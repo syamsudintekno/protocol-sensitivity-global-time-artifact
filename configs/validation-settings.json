@@ -1,0 +1,106 @@
+{
+  "unit": "node_code",
+  "m": 1,
+  "q": 40,
+  "ranking_tie_break": "lexical_unit_id",
+  "fit_schedule": {
+    "updates": 500,
+    "batch_size": 4096,
+    "loss_block_size": 50,
+    "loss_denominator_floor": 1e-08,
+    "loss_threshold": 0.05
+  },
+  "validation_seeds": [
+    101,
+    211
+  ],
+  "near_tie_multiplier": 1.0,
+  "trial_grid": {
+    "bpr_mf": {
+      "01": {
+        "learning_rate": 0.01,
+        "embedding_dim": 32,
+        "l2": 0.0001
+      },
+      "02": {
+        "learning_rate": 0.01,
+        "embedding_dim": 64,
+        "l2": 0.0001
+      },
+      "03": {
+        "learning_rate": 0.02,
+        "embedding_dim": 32,
+        "l2": 0.0001
+      },
+      "04": {
+        "learning_rate": 0.02,
+        "embedding_dim": 64,
+        "l2": 0.0001
+      }
+    },
+    "lightgcn": {
+      "01": {
+        "learning_rate": 0.001,
+        "embedding_dim": 64,
+        "l2": 0.0001,
+        "layers": 1
+      },
+      "02": {
+        "learning_rate": 0.001,
+        "embedding_dim": 64,
+        "l2": 0.0001,
+        "layers": 2
+      },
+      "03": {
+        "learning_rate": 0.005,
+        "embedding_dim": 64,
+        "l2": 0.0001,
+        "layers": 1
+      },
+      "04": {
+        "learning_rate": 0.005,
+        "embedding_dim": 64,
+        "l2": 0.0001,
+        "layers": 2
+      }
+    },
+    "lightgcnpp": {
+      "01": {
+        "learning_rate": 0.001,
+        "embedding_dim": 64,
+        "l2": 0.0001,
+        "layers": 2,
+        "alpha": 0.6,
+        "beta": -0.1,
+        "gamma": 0.0
+      },
+      "02": {
+        "learning_rate": 0.001,
+        "embedding_dim": 64,
+        "l2": 0.0001,
+        "layers": 2,
+        "alpha": 0.6,
+        "beta": -0.1,
+        "gamma": 0.2
+      },
+      "03": {
+        "learning_rate": 0.005,
+        "embedding_dim": 64,
+        "l2": 0.0001,
+        "layers": 2,
+        "alpha": 0.6,
+        "beta": -0.1,
+        "gamma": 0.0
+      },
+      "04": {
+        "learning_rate": 0.005,
+        "embedding_dim": 64,
+        "l2": 0.0001,
+        "layers": 2,
+        "alpha": 0.6,
+        "beta": -0.1,
+        "gamma": 0.2
+      }
+    }
+  }
+}

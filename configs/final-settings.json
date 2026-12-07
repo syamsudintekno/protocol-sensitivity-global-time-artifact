@@ -1,0 +1,30 @@
+{
+  "unit": "node_code",
+  "m": 1,
+  "q": 40,
+  "ranking_tie_break": "lexical_unit_id",
+  "fit_schedule": {
+    "updates": 500,
+    "batch_size": 4096,
+    "loss_block_size": 50,
+    "loss_denominator_floor": 1e-08,
+    "loss_threshold": 0.05
+  },
+  "final_seeds": [
+    307,
+    401,
+    503,
+    601
+  ],
+  "reporting": {
+    "candidate_bin_upper_bounds": [
+      39,
+      79,
+      119
+    ],
+    "random_replicates": 1999,
+    "random_seed": 583,
+    "joint_replicates": 9999,
+    "joint_seed": 223
+  }
+}
